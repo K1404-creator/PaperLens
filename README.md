@@ -16,7 +16,7 @@ Python · Streamlit · Sentence Transformers · FAISS · PyMuPDF · NumPy · Sci
 ## Run Locally
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PaperLens.git
+git clone https://github.com/K1404-creator/PaperLens.git
 cd PaperLens
 
 python -m venv venv
